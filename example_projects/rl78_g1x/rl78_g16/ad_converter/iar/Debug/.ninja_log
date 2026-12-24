@@ -1,0 +1,19 @@
+# ninja log v5
+1	120	7113564989370831	C:/Users/a5134596/Desktop/G16_kakuhan/G16_ADC_APN/IAR/Debug/Obj/main.o	bfc5e5cf654e5c67
+2	108	7113565853757128	C:/Users/a5134596/Desktop/G16_kakuhan/G16_ADC_APN/IAR/Debug/Obj/main.o	bfc5e5cf654e5c67
+0	106	7113565885085872	C:/Users/a5134596/Desktop/G16_kakuhan/G16_ADC_APN/IAR/Debug/Obj/Renesas_SC/smc_gen/Config_ADC/Config_ADC_user.o	89bc19adc3d637fd
+3	414	7113566219447231	C:/Users/a5134596/Desktop/G16_kakuhan/G16_ADC_APN/IAR/Debug/Obj/Renesas_SC/smc_gen/Config_ADC/Config_ADC.o	e9cbf18d557cb884
+12	443	7113566219766174	C:/Users/a5134596/Desktop/G16_kakuhan/G16_ADC_APN/IAR/Debug/Obj/Renesas_SC/smc_gen/r_bsp/mcu/all/r_bsp_common_iar.o	7a0c01c971b78171
+329	459	7113566219895735	C:/Users/a5134596/Desktop/G16_kakuhan/G16_ADC_APN/IAR/Debug/Obj/Renesas_SC/smc_gen/r_bsp/mcu/all/cstartup.o	6551eeb709c97007
+336	478	7113566220085101	C:/Users/a5134596/Desktop/G16_kakuhan/G16_ADC_APN/IAR/Debug/Obj/Renesas_SC/smc_gen/general/r_cg_ad_common.o	2c8a152709ad71b4
+416	544	7113566220752864	C:/Users/a5134596/Desktop/G16_kakuhan/G16_ADC_APN/IAR/Debug/Obj/Renesas_SC/smc_gen/r_bsp/board/generic_rl78_g16/r_bsp_init.o	c44a70151488080e
+445	592	7113566221221309	C:/Users/a5134596/Desktop/G16_kakuhan/G16_ADC_APN/IAR/Debug/Obj/Renesas_SC/smc_gen/r_bsp/board/generic_rl78_g16/hdwinit.o	622aff303f44ac11
+461	610	7113566221330937	C:/Users/a5134596/Desktop/G16_kakuhan/G16_ADC_APN/IAR/Debug/Obj/Renesas_SC/smc_gen/general/r_cg_systeminit.o	b9411b4052c98c31
+480	620	7113566221480433	C:/Users/a5134596/Desktop/G16_kakuhan/G16_ADC_APN/IAR/Debug/Obj/Renesas_SC/smc_gen/r_bsp/mcu/rl78_g16/vecttbl.o	3c5e3743c6bb7c20
+546	680	7113566222118302	C:/Users/a5134596/Desktop/G16_kakuhan/G16_ADC_APN/IAR/Debug/Obj/Renesas_SC/smc_gen/r_bsp/mcu/rl78_g16/mcu_clocks.o	6d75fd79753077b0
+594	704	7113566222367522	C:/Users/a5134596/Desktop/G16_kakuhan/G16_ADC_APN/IAR/Debug/Obj/Renesas_SC/smc_gen/r_bsp/mcu/all/r_bsp_common.o	ecb38225cd407054
+706	1357	7113566228853868	C:/Users/a5134596/Desktop/G16_kakuhan/G16_ADC_APN/IAR/Debug/Exe/r01an6895.out	55f090962890e15e
+2	5505	7113670340906291	C:/Users/a5134596/Desktop/G16_kakuhan/G16_ADC_APN/IAR/Debug/Obj/Renesas_SC/smc_gen/Config_ADC/Config_ADC_user.o	89bc19adc3d637fd
+14	445	7113670406886837	C:/Users/a5134596/Desktop/G16_kakuhan/G16_ADC_APN/IAR/Debug/Exe/r01an6895.out	55f090962890e15e
+5	4991	7113689392375633	C:/Users/a5134596/Desktop/G16_kakuhan/G16_ADC_APN/IAR/Debug/Obj/Renesas_SC/smc_gen/Config_ADC/Config_ADC.o	e9cbf18d557cb884
+4993	5075	7113689393292455	C:/Users/a5134596/Desktop/G16_kakuhan/G16_ADC_APN/IAR/Debug/Exe/r01an6895.out	55f090962890e15e

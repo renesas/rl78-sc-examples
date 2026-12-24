@@ -1,0 +1,32 @@
+-MAKEUD=C:\Users\a5089302\e2_studio\workspace\r01an6726\HardwareDebug/r01an6726_l.ud
+-device="C:/Users/a5089302/.eclipse/com.renesas.platform_1435879475/DebugComp/RL78/RL78/Common/DR5F12068.DVF"
+-list="r01an6726.map"
+-nooptimize
+-entry=_start
+-auto_section_layout
+-security_id=00000000000000000000
+-debug_monitor=01E00-01FFF
+-user_opt_byte=EFFBF9
+-ocdbg=85
+-input=".\src/smc_gen/r_bsp/board/generic_rl78_g15\stkinit.obj"
+-input=".\src/smc_gen/r_bsp/mcu/all\cstart.obj"
+-input=".\src/smc_gen/r_bsp/mcu/all\r_bsp_common_ccrl.obj"
+-input=".\src\main.obj"
+-input=".\src/smc_gen/Config_UART0\Config_UART0.obj"
+-input=".\src/smc_gen/Config_UART0\Config_UART0_user.obj"
+-input=".\src/smc_gen/general\r_cg_sau_common.obj"
+-input=".\src/smc_gen/general\r_cg_systeminit.obj"
+-input=".\src/smc_gen/r_bsp/board/generic_rl78_g15\hdwinit.obj"
+-input=".\src/smc_gen/r_bsp/board/generic_rl78_g15\r_bsp_init.obj"
+-input=".\src/smc_gen/r_bsp/mcu/all\r_bsp_common.obj"
+-input=".\src/smc_gen/r_bsp/mcu/rl78_g15\mcu_clocks.obj"
+-library="C:\Program Files (x86)\Renesas Electronics\CS+\CC\CC-RL\V1.12.00\lib\rl78nm4s99.lib"
+-library="C:\Program Files (x86)\Renesas Electronics\CS+\CC\CC-RL\V1.12.00\lib\rl78nm4r.lib"
+-library="C:\Program Files (x86)\Renesas Electronics\CS+\CC\CC-RL\V1.12.00\lib\malloc_n.lib"
+-output="r01an6726.abs"
+-debug
+-nocompress
+-memory=high
+-rom=.data=.dataR,.sdata=.sdataR
+-nomessage
+-nologo

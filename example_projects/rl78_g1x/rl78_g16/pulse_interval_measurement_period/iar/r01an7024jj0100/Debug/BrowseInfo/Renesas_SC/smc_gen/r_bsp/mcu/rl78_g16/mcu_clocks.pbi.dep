@@ -1,0 +1,27 @@
+C:\work\r01an7024jj0100\Workspace\IAR\r01an7024jj0100\Debug\BrowseInfo\Renesas_SC\smc_gen\r_bsp\mcu\rl78_g16\mcu_clocks.pbi: \
+  C:\work\r01an7024jj0100\Workspace\IAR\r01an7024jj0100\src\smc_gen\r_bsp\mcu\rl78_g16\mcu_clocks.c \
+  C:\work\r01an7024jj0100\Workspace\IAR\r01an7024jj0100\src\smc_gen\r_bsp\platform.h \
+  C:\work\r01an7024jj0100\Workspace\IAR\r01an7024jj0100\src\smc_gen\r_bsp\.\board\generic_rl78_g16\r_bsp.h \
+  C:\work\r01an7024jj0100\Workspace\IAR\r01an7024jj0100\src\smc_gen\r_config\r_bsp_config.h \
+  C:\work\r01an7024jj0100\Workspace\IAR\r01an7024jj0100\src\smc_gen\r_bsp\mcu\all\r_bsp_rl78_compiler.h \
+  C:\work\r01an7024jj0100\Workspace\IAR\r01an7024jj0100\src\smc_gen\r_bsp\mcu\all\r_bsp_common.h \
+  C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.1_2\rl78\inc\c\stdint.h \
+  C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.1_2\rl78\inc\c\ycheck.h \
+  C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.1_2\rl78\inc\c\yvals.h \
+  C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.1_2\rl78\inc\c\DLib_Defaults.h \
+  C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.1_2\rl78\inc\c\DLib_Config_Normal.h \
+  C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.1_2\rl78\inc\DLib_Product.h \
+  C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.1_2\rl78\inc\c\stdbool.h \
+  C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.1_2\rl78\inc\c\stdio.h \
+  C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.1_2\rl78\inc\c\ysizet.h \
+  C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.1_2\rl78\inc\c\stddef.h \
+  C:\work\r01an7024jj0100\Workspace\IAR\r01an7024jj0100\src\smc_gen\r_bsp\mcu\all\r_rtos.h \
+  C:\work\r01an7024jj0100\Workspace\IAR\r01an7024jj0100\src\smc_gen\r_bsp\mcu\all\fsp_common_api.h \
+  C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.1_2\rl78\inc\c\assert.h \
+  C:\work\r01an7024jj0100\Workspace\IAR\r01an7024jj0100\src\smc_gen\r_bsp\mcu\all\r_fsp_error.h \
+  C:\work\r01an7024jj0100\Workspace\IAR\r01an7024jj0100\src\smc_gen\r_bsp\mcu\rl78_g16\register_access\iccrl\iodefine.h \
+  C:\work\r01an7024jj0100\Workspace\IAR\r01an7024jj0100\src\smc_gen\r_bsp\mcu\rl78_g16\register_access\iccrl\iodefine_ext.h \
+  C:\work\r01an7024jj0100\Workspace\IAR\r01an7024jj0100\src\smc_gen\r_bsp\mcu\rl78_g16\register_access\iccrl\intrinsics.h \
+  C:\work\r01an7024jj0100\Workspace\IAR\r01an7024jj0100\src\smc_gen\r_bsp\mcu\rl78_g16\mcu_clocks.h \
+  C:\work\r01an7024jj0100\Workspace\IAR\r01an7024jj0100\src\smc_gen\r_bsp\mcu\rl78_g16\mcu_info.h \
+  C:\work\r01an7024jj0100\Workspace\IAR\r01an7024jj0100\src\smc_gen\r_bsp\board\generic_rl78_g16\hdwinit.h

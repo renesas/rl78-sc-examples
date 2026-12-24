@@ -1,0 +1,12 @@
+-cpu=S2
+-use_mda=not_use
+-c
+-dev="C:/Users/a5089302/.eclipse/com.renesas.platform_1435879475/DebugComp/RL78/RL78/Common/DR5F121BC.DVF"
+-MAKEUD="C:\Users\a5089302\Desktop\e2studio\r01an6903\HardwareDebug\src\smc_gen\general"
+-I "C:\Users\a5089302\Desktop\e2studio\r01an6903\src\smc_gen\general"
+-I "C:\Users\a5089302\Desktop\e2studio\r01an6903\src\smc_gen\r_bsp"
+-I "C:\Users\a5089302\Desktop\e2studio\r01an6903\src\smc_gen\r_config"
+-I "C:\Users\a5089302\Desktop\e2studio\r01an6903\src\smc_gen\Config_UART0" 
+-character_set=utf8
+-lang=c99
+-g

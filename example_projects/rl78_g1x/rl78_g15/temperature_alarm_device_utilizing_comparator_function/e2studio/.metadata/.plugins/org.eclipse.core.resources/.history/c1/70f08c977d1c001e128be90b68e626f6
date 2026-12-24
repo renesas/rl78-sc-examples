@@ -1,0 +1,12 @@
+-cpu=S2
+-use_mda=not_use
+-c
+-dev="C:/Users/a5134608/.eclipse/com.renesas.platform_159243414/DebugComp/RL78/RL78/Common/DR5F12068.DVF"
+-MAKEUD="C:\Users\a5134608\Documents\RL78ファミリ\G15\アプリケーションノート\コンパレータ_APN\G15_APN_comparator_e2\G15_APN_comparator_e2studio\HardwareDebug\src\smc_gen\r_bsp\board\generic_rl78_g15"
+-I "C:\Users\a5134608\Documents\RL78ファミリ\G15\アプリケーションノート\コンパレータ_APN\G15_APN_comparator_e2\G15_APN_comparator_e2studio\src\smc_gen\r_bsp"
+-I "C:\Users\a5134608\Documents\RL78ファミリ\G15\アプリケーションノート\コンパレータ_APN\G15_APN_comparator_e2\G15_APN_comparator_e2studio\src\smc_gen\general"
+-I "C:\Users\a5134608\Documents\RL78ファミリ\G15\アプリケーションノート\コンパレータ_APN\G15_APN_comparator_e2\G15_APN_comparator_e2studio\src\smc_gen\r_config"
+-I "C:\Users\a5134608\Documents\RL78ファミリ\G15\アプリケーションノート\コンパレータ_APN\G15_APN_comparator_e2\G15_APN_comparator_e2studio\src\smc_gen\Config_PCLBUZ0"
+-I "C:\Users\a5134608\Documents\RL78ファミリ\G15\アプリケーションノート\コンパレータ_APN\G15_APN_comparator_e2\G15_APN_comparator_e2studio\src\smc_gen\Config_COMP0" 
+-character_set=utf8
+-g

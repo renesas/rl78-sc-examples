@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<QE>
+    <Segment id="Project">
+        <Setting id="SrcGeneratedPath" value="src/smc_gen"/>
+    </Segment>
+    <Segment id="Pin">
+        <Setting id="P137" value="TI00"/>
+        <Setting id="P01" value="TOOLRxD"/>
+        <Setting id="P00" value="TOOLTxD"/>
+        <Setting id="P125" value="_RESET"/>
+        <Setting id="P122" value="XT2"/>
+        <Setting id="P121" value="XT1"/>
+        <Setting id="P40" value="TOOL0"/>
+    </Segment>
+    <Segment id="Device">
+        <Setting id="Series" value="RL78G1x"/>
+        <Setting id="Group" value="RL78G16"/>
+        <Setting id="Board" value="RL78G16_FastPrototypingBoard (V1.00)"/>
+        <Setting id="PartNo" value="R5F121BCxFP"/>
+        <Setting id="PinCount" value="32"/>
+    </Segment>
+    <Segment id="Clock">
+        <Setting id="FMAIN" value="16000.0"/>
+        <Setting id="FSXP" value="32.768"/>
+        <Setting id="VDD" value="4.0"/>
+        <Setting id="FIL" value="15.0"/>
+        <Setting id="FSUB" value="32.768"/>
+        <Setting id="FCLK" value="16000.0"/>
+    </Segment>
+    <Segment id="Component">
+        <Setting id="Config_TAU0_0" value="CG"/>
+        <Setting id="r_bsp" value=""/>
+        <Segment component="com.renesas.smc.tools.swcomponent.codegenerator.rl78.inputpulint" id="Config_TAU0_0" source="com.renesas.smc.tools.swcomponent.codegenerator.source">
+            <Setting id="NoiseFilter" value="disable"/>
+            <Setting id="EdgeSelect" value="both"/>
+            <Setting id="InterruptEnable" value="enable"/>
+            <Setting id="Priority" value="Level3"/>
+            <Setting id="OperationClock" value="CK0"/>
+            <Setting id="StartInt" value="disable"/>
+            <Setting id="ClockSource" value="FCLK1"/>
+        </Segment>
+        <Segment component="r_bsp1.60" id="r_bsp" source="com.renesas.smc.tools.swcomponent.rl78.sis.source">
+            <Setting id="BSP_CFG_PARAM_CHECKING_ENABLE" value="1"/>
+            <Setting id="BSP_CFG_USER_WARM_START_PRE_C_FUNCTION" value="my_sw_warmstart_prec_function"/>
+            <Setting id="BSP_CFG_CLOCK_OPERATION_API_FUNCTIONS_DISABLE" value="1"/>
+            <Setting id="BSP_CFG_SET_CLOCK_SOURCE_API_FUNCTIONS_DISABLE" value="1"/>
+            <Setting id="BSP_CFG_WDT_REFRESH_ENABLE" value="0"/>
+            <Setting id="BSP_CFG_GET_FREQ_API_FUNCTIONS_DISABLE" value="0"/>
+            <Setting id="BSP_CFG_USER_WARM_START_CALLBACK_PRE_INITC_ENABLED" value="0"/>
+            <Setting id="BSP_CFG_SOFTWARE_DELAY_API_FUNCTIONS_DISABLE" value="1"/>
+            <Setting id="BSP_CFG_CHIP_STATE_CTRL_GUARD" value="0"/>
+            <Setting id="BSP_CFG_CHANGE_CLOCK_SETTING_API_FUNCTIONS_DISABLE" value="1"/>
+            <Setting id="BSP_CFG_STARTUP_DISABLE" value="0"/>
+            <Setting id="BSP_CFG_PORT_FUNCTION_GUARD" value="0"/>
+            <Setting id="BSP_CFG_USER_WARM_START_POST_C_FUNCTION" value="my_sw_warmstart_postc_function"/>
+            <Setting id="BSP_CFG_CONFIGURATOR_SELECT" value="1"/>
+            <Setting id="BSP_CFG_USER_WARM_START_CALLBACK_POST_INITC_ENABLED" value="0"/>
+            <Setting id="BSP_CFG_RAM_GUARD_FUNC" value="0"/>
+            <Setting id="BSP_CFG_INT_FUNCTION_GUARD" value="0"/>
+        </Segment>
+    </Segment>
+</QE>

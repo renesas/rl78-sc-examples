@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<QE>
+    <Segment id="Project">
+        <Setting id="SrcGeneratedPath" value="src/smc_gen"/>
+    </Segment>
+    <Segment id="Pin">
+        <Setting id="P01" value="TOOLRxD"/>
+        <Setting id="P00" value="TOOLTxD"/>
+        <Setting id="P125" value="_RESET"/>
+        <Setting id="P05" value="RxD0"/>
+        <Setting id="P04" value="TxD0"/>
+        <Setting id="P40" value="TOOL0"/>
+    </Segment>
+    <Segment id="Device">
+        <Setting id="Series" value="RL78G1x"/>
+        <Setting id="Group" value="RL78G16"/>
+        <Setting id="Board" value="カスタムユーザボード"/>
+        <Setting id="PartNo" value="R5F121BCxFP"/>
+        <Setting id="PinCount" value="32"/>
+    </Segment>
+    <Segment id="Clock">
+        <Setting id="FMAIN" value="16000.0"/>
+        <Setting id="FSXP" value="15.0"/>
+        <Setting id="VDD" value="2.4"/>
+        <Setting id="FIL" value="15.0"/>
+        <Setting id="FCLK" value="16000.0"/>
+    </Segment>
+    <Segment id="Component">
+        <Setting id="r_bsp" value=""/>
+        <Setting id="Config_UART0" value="CG"/>
+    </Segment>
+</QE>

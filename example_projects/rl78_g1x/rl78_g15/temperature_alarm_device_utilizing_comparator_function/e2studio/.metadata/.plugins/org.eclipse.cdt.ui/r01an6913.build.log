@@ -1,0 +1,7 @@
+17:15:28 **** プロジェクト r01an6913 に対する構成 HardwareDebug の 逐次ビルド ****
+make -j8 all 
+udcollector -subcommand=udSubcommand.tmp -output=r01an6913.udm
+'Build complete.'
+
+17:15:28 Build Finished. 0 errors, 0 warnings. (took 413ms)
+
