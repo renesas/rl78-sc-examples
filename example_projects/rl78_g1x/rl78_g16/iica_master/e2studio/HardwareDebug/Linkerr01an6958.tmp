@@ -1,0 +1,40 @@
+-MAKEUD=C:\Users\a5134596\Desktop\G16_kakuhan\G16_I2C_APN\I2C_master\workspace\e2studio\r01an6958\HardwareDebug/r01an6958_l.ud
+-device="C:/Users/a5134596/.eclipse/com.renesas.platform_816018980/DebugComp/RL78/RL78/Common/DR5F121BC.DVF"
+-list="r01an6958.map"
+-nooptimize
+-entry=_start
+-auto_section_layout
+-security_id=00000000000000000000
+-debug_monitor=07E00-07FFF
+-user_opt_byte=EFFBF9
+-ocdbg=85
+-input=".\src/smc_gen/r_bsp/board/generic_rl78_g16\stkinit.obj"
+-input=".\src/smc_gen/r_bsp/mcu/all\cstart.obj"
+-input=".\src/smc_gen/r_bsp/mcu/all\r_bsp_common_ccrl.obj"
+-input=".\src\r01an6958.obj"
+-input=".\src/smc_gen/Config_IICA0\Config_IICA0.obj"
+-input=".\src/smc_gen/Config_IICA0\Config_IICA0_user.obj"
+-input=".\src/smc_gen/Config_IT\Config_IT.obj"
+-input=".\src/smc_gen/Config_IT\Config_IT_user.obj"
+-input=".\src/smc_gen/Config_PORT\Config_PORT.obj"
+-input=".\src/smc_gen/Config_PORT\Config_PORT_user.obj"
+-input=".\src/smc_gen/Config_TAU0_2\Config_TAU0_2.obj"
+-input=".\src/smc_gen/Config_TAU0_2\Config_TAU0_2_user.obj"
+-input=".\src/smc_gen/general\r_cg_iica_common.obj"
+-input=".\src/smc_gen/general\r_cg_it_common.obj"
+-input=".\src/smc_gen/general\r_cg_systeminit.obj"
+-input=".\src/smc_gen/general\r_cg_tau_common.obj"
+-input=".\src/smc_gen/r_bsp/board/generic_rl78_g16\hdwinit.obj"
+-input=".\src/smc_gen/r_bsp/board/generic_rl78_g16\r_bsp_init.obj"
+-input=".\src/smc_gen/r_bsp/mcu/all\r_bsp_common.obj"
+-input=".\src/smc_gen/r_bsp/mcu/rl78_g16\mcu_clocks.obj"
+-library="C:\Program Files (x86)\Renesas\RL78\1_12_0\lib\rl78nm4s99.lib"
+-library="C:\Program Files (x86)\Renesas\RL78\1_12_0\lib\rl78nm4r.lib"
+-library="C:\Program Files (x86)\Renesas\RL78\1_12_0\lib\malloc_n.lib"
+-output="r01an6958.abs"
+-debug
+-nocompress
+-memory=high
+-rom=.data=.dataR,.sdata=.sdataR
+-nomessage
+-nologo

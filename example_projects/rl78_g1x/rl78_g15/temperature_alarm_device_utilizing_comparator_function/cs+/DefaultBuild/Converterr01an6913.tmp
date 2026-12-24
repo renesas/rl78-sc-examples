@@ -1,0 +1,6 @@
+-MAKEUD=C:\Users\a5134608\Documents\RL78ファミリ\G15\アプリケーションノート\コンパレータ_APN\r01an6913xx0100-rl78g15\workspace\CS+\DefaultBuild\\r01an6913_c.ud
+-form=stype
+-output="r01an6913.mot"
+-byte_count=10
+-nomessage
+-nologo

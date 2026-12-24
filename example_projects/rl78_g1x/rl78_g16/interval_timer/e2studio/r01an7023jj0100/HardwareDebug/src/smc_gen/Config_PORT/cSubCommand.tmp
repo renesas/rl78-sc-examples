@@ -1,0 +1,16 @@
+-cpu=S2
+-use_mda=not_use
+-c
+-dev="C:/Users/a5134596/.eclipse/com.renesas.platform_816018980/DebugComp/RL78/RL78/Common/DR5F121BC.DVF"
+-MAKEUD="C:\Users\a5134596\Downloads\test\r01an7023jj0100\r01an7023jj0100\Workspace\e2studio\r01an7023jj0100\HardwareDebug\src\smc_gen\Config_PORT"
+-I "C:\Users\a5134596\Downloads\test\r01an7023jj0100\r01an7023jj0100\Workspace\e2studio\r01an7023jj0100\src\smc_gen\general"
+-I "C:\Users\a5134596\Downloads\test\r01an7023jj0100\r01an7023jj0100\Workspace\e2studio\r01an7023jj0100\src\smc_gen\r_pincfg"
+-I "C:\Users\a5134596\Downloads\test\r01an7023jj0100\r01an7023jj0100\Workspace\e2studio\r01an7023jj0100\src\smc_gen"
+-I "C:\Users\a5134596\Downloads\test\r01an7023jj0100\r01an7023jj0100\Workspace\e2studio\r01an7023jj0100\src\smc_gen\r_config"
+-I "C:\Users\a5134596\Downloads\test\r01an7023jj0100\r01an7023jj0100\Workspace\e2studio\r01an7023jj0100\src\smc_gen\r_bsp"
+-I "C:\Users\a5134596\Downloads\test\r01an7023jj0100\r01an7023jj0100\Workspace\e2studio\r01an7023jj0100\src\smc_gen\Config_INTC"
+-I "C:\Users\a5134596\Downloads\test\r01an7023jj0100\r01an7023jj0100\Workspace\e2studio\r01an7023jj0100\src\smc_gen\Config_PORT"
+-I "C:\Users\a5134596\Downloads\test\r01an7023jj0100\r01an7023jj0100\Workspace\e2studio\r01an7023jj0100\src\smc_gen\Config_TAU0_0"
+-character_set=utf8
+-lang=c99
+-g

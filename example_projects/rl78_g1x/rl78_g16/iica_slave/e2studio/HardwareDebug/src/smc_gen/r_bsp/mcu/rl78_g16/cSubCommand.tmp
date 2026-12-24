@@ -1,0 +1,12 @@
+-cpu=S2
+-use_mda=not_use
+-c
+-dev="C:/Users/a5134596/.eclipse/com.renesas.platform_816018980/DebugComp/RL78/RL78/Common/DR5F121BC.DVF"
+-MAKEUD="C:\Users\a5134596\Desktop\G16_kakuhan\G16_I2C_APN\I2C_slave\r01an6959xx100-rl78g16-serial\workspace\e2studio\r01an6959\HardwareDebug\src\smc_gen\r_bsp\mcu\rl78_g16"
+-I "C:\Users\a5134596\Desktop\G16_kakuhan\G16_I2C_APN\I2C_slave\r01an6959xx100-rl78g16-serial\workspace\e2studio\r01an6959\src\smc_gen\general"
+-I "C:\Users\a5134596\Desktop\G16_kakuhan\G16_I2C_APN\I2C_slave\r01an6959xx100-rl78g16-serial\workspace\e2studio\r01an6959\src\smc_gen\r_config"
+-I "C:\Users\a5134596\Desktop\G16_kakuhan\G16_I2C_APN\I2C_slave\r01an6959xx100-rl78g16-serial\workspace\e2studio\r01an6959\src\smc_gen\r_bsp"
+-I "C:\Users\a5134596\Desktop\G16_kakuhan\G16_I2C_APN\I2C_slave\r01an6959xx100-rl78g16-serial\workspace\e2studio\r01an6959\src\smc_gen\Config_IICA0" 
+-character_set=utf8
+-lang=c99
+-g

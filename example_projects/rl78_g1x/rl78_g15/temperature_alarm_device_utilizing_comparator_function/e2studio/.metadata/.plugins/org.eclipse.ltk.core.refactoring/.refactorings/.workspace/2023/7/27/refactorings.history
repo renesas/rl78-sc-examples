@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="リソース名を &apos;G15_APN_comparator_e2studio&apos; から &apos;r01an6913&apos; に変更します" description="リソース &apos;G15_APN_comparator_e2studio&apos; の名前変更" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/G15_APN_comparator_e2studio" name="r01an6913" stamp="1688605904102" updateReferences="true"/>
+</session>

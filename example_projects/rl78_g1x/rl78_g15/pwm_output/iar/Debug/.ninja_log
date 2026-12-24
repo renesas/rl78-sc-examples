@@ -1,0 +1,17 @@
+# ninja log v5
+106	327	7035958209131951	C:/Users/a5089302/Desktop/IAR/Debug/Obj/Renesas_SC/smc_gen/r_bsp/mcu/all/r_bsp_common_iar.o	d3aecb66477c5f76
+3	342	7035958209288246	C:/Users/a5089302/Desktop/IAR/Debug/Obj/Renesas_SC/smc_gen/r_bsp/mcu/all/cstartup.o	b6a90ee03f59927
+770	902	7035958214764912	C:/Users/a5089302/Desktop/IAR/Debug/Exe/r01an6829.out	81e12574e0bfc783
+442	585	7035958211605856	C:/Users/a5089302/Desktop/IAR/Debug/Obj/Renesas_SC/smc_gen/r_bsp/board/generic_rl78_g15/hdwinit.o	4fbe67dcee7f7992
+115	415	7035958209913192	C:/Users/a5089302/Desktop/IAR/Debug/Obj/Renesas_SC/smc_gen/Config_TAU0_0/Config_TAU0_0_user.o	ee7413654b02a2b1
+328	512	7035958210759570	C:/Users/a5089302/Desktop/IAR/Debug/Obj/Renesas_SC/smc_gen/Config_TAU0_0/Config_TAU0_0.o	3526b6bf2df26ace
+638	754	7035958213295118	C:/Users/a5089302/Desktop/IAR/Debug/Obj/Renesas_SC/smc_gen/r_bsp/mcu/rl78_g15/vecttbl.o	69ce2915659b85bd
+292	437	7035958210134553	C:/Users/a5089302/Desktop/IAR/Debug/Obj/Renesas_SC/smc_gen/Config_PORT/Config_PORT_user.o	c25c2f4c7cbc6141
+344	492	7035958210759570	C:/Users/a5089302/Desktop/IAR/Debug/Obj/Renesas_SC/smc_gen/Config_PORT/Config_PORT.o	b2953c201edad15e
+498	636	7035958212136270	C:/Users/a5089302/Desktop/IAR/Debug/Obj/Renesas_SC/smc_gen/r_bsp/mcu/all/r_bsp_common.o	ec892fab69c8e759
+568	707	7035958212917500	C:/Users/a5089302/Desktop/IAR/Debug/Obj/Renesas_SC/smc_gen/general/r_cg_tau_common.o	9e9c19fc2630b048
+515	654	7035958212292584	C:/Users/a5089302/Desktop/IAR/Debug/Obj/Renesas_SC/smc_gen/r_bsp/board/generic_rl78_g15/r_bsp_init.o	b6427523f3e849e2
+421	565	7035958211449621	C:/Users/a5089302/Desktop/IAR/Debug/Obj/Renesas_SC/smc_gen/general/r_cg_systeminit.o	7c694ceeeb6ed395
+656	768	7035958213462650	C:/Users/a5089302/Desktop/IAR/Debug/Obj/Renesas_SC/smc_gen/r_bsp/mcu/rl78_g15/mcu_clocks.o	73417ff70675d363
+588	723	7035958213073738	C:/Users/a5089302/Desktop/IAR/Debug/Obj/main.o	965d98e045c7b1fb
+905	937	7035958215298769	C:/Users/a5089302/Desktop/IAR/Debug/Exe/r01an6829.srec	e5400880e8b3290e

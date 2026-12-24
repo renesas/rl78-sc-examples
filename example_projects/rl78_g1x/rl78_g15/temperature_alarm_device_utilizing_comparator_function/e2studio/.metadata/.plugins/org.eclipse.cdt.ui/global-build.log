@@ -1,0 +1,81 @@
+Extracting support files...
+13:20:23 **** プロジェクト r01an6913 に対する構成 HardwareDebug の ビルド ****
+make -j8 all 
+'Invoking: Linker'
+'Building target:'
+Linkerr01an6913.tmp=
+    -MAKEUD=C:\Users\a5134608\Documents\RL78繝輔ぃ繝溘Μ\G15\繧｢繝励Μ繧ｱ繝ｼ繧ｷ繝ｧ繝ｳ繝弱?ｼ繝?\繧ｳ繝ｳ繝代Ξ繝ｼ繧ｿ_APN\G15_APN_comparator_e2\r01an6913\HardwareDebug/r01an6913_l.ud
+    -device="C:/Users/a5134608/.eclipse/com.renesas.platform_159243414/DebugComp/RL78/RL78/Common/DR5F12068.DVF"
+    -list="r01an6913.map"
+    -nooptimize
+    -entry=_start
+    -auto_section_layout
+    -security_id=00000000000000000000
+    -debug_monitor=01E00-01FFF
+    -user_opt_byte=EFF7F9
+    -ocdbg=85
+    -input=".\src/smc_gen/r_bsp/board/generic_rl78_g15\stkinit.obj"
+    -input=".\src/smc_gen/r_bsp/mcu/all\cstart.obj"
+    -input=".\src/smc_gen/r_bsp/mcu/all\r_bsp_common_ccrl.obj"
+    -input=".\src\G15_APN_comparator_e2studio.obj"
+    -input=".\src/smc_gen/Config_COMP0\Config_COMP0.obj"
+    -input=".\src/smc_gen/Config_COMP0\Config_COMP0_user.obj"
+    -input=".\src/smc_gen/Config_PCLBUZ0\Config_PCLBUZ0.obj"
+    -input=".\src/smc_gen/Config_PCLBUZ0\Config_PCLBUZ0_user.obj"
+    -input=".\src/smc_gen/general\r_cg_comp_common.obj"
+    -input=".\src/smc_gen/general\r_cg_systeminit.obj"
+    -input=".\src/smc_gen/r_bsp/board/generic_rl78_g15\hdwinit.obj"
+    -input=".\src/smc_gen/r_bsp/board/generic_rl78_g15\r_bsp_init.obj"
+    -input=".\src/smc_gen/r_bsp/mcu/all\r_bsp_common.obj"
+    -input=".\src/smc_gen/r_bsp/mcu/rl78_g15\mcu_clocks.obj"
+    -library="C:\Program Files (x86)\Renesas\RL78\1_12_0\lib\rl78nm4s99.lib"
+    -library="C:\Program Files (x86)\Renesas\RL78\1_12_0\lib\rl78nm4r.lib"
+    -library="C:\Program Files (x86)\Renesas\RL78\1_12_0\lib\malloc_n.lib"
+    -output="r01an6913.abs"
+    -debug
+    -nocompress
+    -memory=high
+    -rom=.data=.dataR,.sdata=.sdataR
+    -nomessage
+    -nologo
+rlink -subcommand="Linkerr01an6913.tmp"
+
+W0561017:Paid license of CC-RL V1 is not found, and the evaluation period has expired. Please consider purchasing the product.
+
+Renesas Optimizing Linker Completed
+'Finished building target:'
+''
+C:\Users\a5134608\.eclipse\com.renesas.platform_159243414\Utilities\\ccrl\renesas_cc_converter r01an6913.abs r01an6913.x
+udcollector -subcommand=udSubcommand.tmp -output=r01an6913.udm
+Loading input file r01an6913.abs
+Parsing the ELF input file.....
+18 segments required LMA fixes
+Converting the DWARF information....
+Constructing the output ELF image....
+Saving the ELF output file r01an6913.x
+'Build complete.'
+Extracting support files...
+15:17:24 **** プロジェクト r01an6913 に対する構成 HardwareDebug の ビルド ****
+make -j8 all 
+udcollector -subcommand=udSubcommand.tmp -output=r01an6913.udm
+'Build complete.'
+Extracting support files...
+16:01:10 **** プロジェクト r01an6913 に対する構成 HardwareDebug の 逐次ビルド ****
+make -j8 all 
+udcollector -subcommand=udSubcommand.tmp -output=r01an6913.udm
+'Build complete.'
+Extracting support files...
+17:12:12 **** プロジェクト r01an6913 に対する構成 HardwareDebug の 逐次ビルド ****
+make -j8 all 
+udcollector -subcommand=udSubcommand.tmp -output=r01an6913.udm
+'Build complete.'
+Extracting support files...
+17:13:46 **** プロジェクト r01an6913 に対する構成 HardwareDebug の 逐次ビルド ****
+make -j8 all 
+udcollector -subcommand=udSubcommand.tmp -output=r01an6913.udm
+'Build complete.'
+Extracting support files...
+17:15:28 **** プロジェクト r01an6913 に対する構成 HardwareDebug の 逐次ビルド ****
+make -j8 all 
+udcollector -subcommand=udSubcommand.tmp -output=r01an6913.udm
+'Build complete.'

@@ -1,0 +1,16 @@
+‹à—j“ú, 7ŒŽ 07, 2023, 15:25:01
+
+<Compiler package version>
+Renesas_CCRL: v1.12.00 -> Renesas_CCRL: v1.12.00
+
+<IDE version>
+CubeSuite+: V8.09.00  [12 Dec 2022]
+
+<Removed options(DefaultBuild)>
+ (Compiler Options)
+-g_line
+
+
+<Moved to the User-defined option(DefaultBuild)>
+ (Assembler Options)
+-Olite

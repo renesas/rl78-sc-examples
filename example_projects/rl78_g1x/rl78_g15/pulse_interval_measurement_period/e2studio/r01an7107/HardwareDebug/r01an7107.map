@@ -1,0 +1,79 @@
+Renesas Optimizing Linker (W3.05.00 )             27-Oct-2023 09:41:08
+
+*** Options ***
+
+-subcommand=Linkerr01an7107.tmp
+-MAKEUD="C:\Users\a5134608\Documents\RL78_family\G15\APN\TAU_frequency_palse\r01an7107xx\0100\Workspace\e2studio\r01an7107\HardwareDebug/r01an7107_l.ud" 
+-device="C:/Users/a5134608/.eclipse/com.renesas.platform_159243414/DebugComp/RL78/RL78/Common/DR5F12068.DVF" 
+-list="r01an7107.map" 
+-nooptimize 
+-entry=_start 
+-auto_section_layout 
+-security_id=00000000000000000000 
+-debug_monitor=01F00-01FFF 
+-user_opt_byte=EFF7F9 
+-ocdbg=85 
+-input=".\src/smc_gen/r_bsp/board/generic_rl78_g15\stkinit.obj"
+-input=".\src/smc_gen/r_bsp/mcu/all\cstart.obj"
+-input=".\src/smc_gen/r_bsp/mcu/all\r_bsp_common_ccrl.obj"
+-input=".\src\r01an7107.obj"
+-input=".\src/smc_gen/Config_TAU0_0\Config_TAU0_0.obj"
+-input=".\src/smc_gen/Config_TAU0_0\Config_TAU0_0_user.obj"
+-input=".\src/smc_gen/general\r_cg_systeminit.obj"
+-input=".\src/smc_gen/general\r_cg_tau_common.obj"
+-input=".\src/smc_gen/r_bsp/board/generic_rl78_g15\hdwinit.obj"
+-input=".\src/smc_gen/r_bsp/board/generic_rl78_g15\r_bsp_init.obj"
+-input=".\src/smc_gen/r_bsp/mcu/all\r_bsp_common.obj"
+-input=".\src/smc_gen/r_bsp/mcu/rl78_g15\mcu_clocks.obj"
+-library="C:\Program Files (x86)\Renesas\RL78\1_12_1\lib\rl78nm4s99.lib"
+-library="C:\Program Files (x86)\Renesas\RL78\1_12_1\lib\rl78nm4r.lib"
+-library="C:\Program Files (x86)\Renesas\RL78\1_12_1\lib\malloc_n.lib"
+-output="r01an7107.abs" 
+-debug 
+-nocompress 
+-memory=high 
+-rom=.data=.dataR,.sdata=.sdataR 
+-nomessage 
+-nologo
+
+*** Error information ***
+
+*** Mapping List ***
+
+SECTION                            START      END         SIZE   ALIGN
+.vect
+                                  00000000  0000007f        80   0
+.constf
+                                  00000080  00000080         0   2
+.init_array
+                                  00000080  00000080         0   2
+.sdata
+                                  00000080  00000080         0   2
+.data
+                                  00000082  00000085         4   2
+.option_byte
+                                  000000c0  000000c3         4   1
+.security_id
+                                  000000c4  000000cd         a   1
+.RLIB
+                                  000000c4  000000c4         0   1
+.SLIB
+                                  000000c4  000000c4         0   1
+.monitor1
+                                  000000ce  000000d7         a   1
+.text
+                                  000000d8  000001b7        e0   1
+.textf
+                                  000001b8  0000030b       154   1
+.const
+                                  00000800  0000081f        20   2
+.monitor2
+                                  00001f00  00001fff       100   1
+.bss
+                                  000ffb00  000ffb00         1   2
+.dataR
+                                  000ffb02  000ffb05         4   2
+.sbss
+                                  000ffe20  000ffe3f        20   2
+.sdataR
+                                  000ffe40  000ffe40         0   2
