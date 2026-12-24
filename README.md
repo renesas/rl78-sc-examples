@@ -57,7 +57,7 @@ Download the ZIP file from the Assets section and obtain the required project.<b
    - [IAREW](https://www.iar.com/embedded-development-tools)
  
 ## Target devices
-- RL78/G1x (Coming soon)
+- RL78/G1x
 - RL78/G2x
 - RL78/L1x (Coming soon)
 - RL78/L2x
